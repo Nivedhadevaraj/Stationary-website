@@ -1,0 +1,97 @@
+body{
+    background-color: #FFF5F7;
+}
+/*nav bar*/
+.nav{
+    display:flex;
+    flex-direction:row;
+    gap:400px;
+}
+.symbols{
+    display:flex;
+    flex-direction: row;
+    gap:20px;
+    margin-top:20px;
+}
+@media(max-width:767px)
+{
+ .nav{
+    display:flex;
+    flex-direction:row;
+    gap:100px;
+}   
+}
+@media((min-width:767px) and (max-width:1024px)){
+    .nav{
+    display:flex;
+    flex-direction:row;
+    gap:200px;
+}
+}
+/*order details page*/
+.order{
+    display:flex;
+    flex-direction:row;
+    gap:100px;
+}
+.left{
+    position:fixed;
+    margin-left:800px;
+    width:400px;
+    height:300px;
+    background-color:white;
+    padding:10px;
+    margin-top:50px;
+}
+.first{
+    display:flex;
+    flex-direction:row;
+    gap:100px;
+}
+.left button{
+    background-color: rgb(59, 2, 73);
+    color:white;
+    width:200px;
+    height:30px;
+    font-size:20px;
+    margin-left:100px;
+    border-radius:10px;
+    margin-top:30px;
+    margin-bottom:30px;
+}
+.left button a{
+    text-decoration: none;
+    color:white;
+}
+.left hr{
+    border-style: dotted;
+}
+.one{
+    display:flex;
+    flex-direction:row; gap:300px;
+}
+.box p{
+    font-size:20px;
+}
+.box{
+    background-color: white;
+    padding:20px;
+    margin-left:100px;
+    margin-top:50px;
+    width:600px;
+    line-height:15px;
+}
+.bank-list {
+      display: none;
+      margin-left: 20px;
+    }
+    .btn {
+      background: #654f5d;
+      color: white;
+      padding: 8px 16px;
+      border: none;
+      border-radius: 20px;
+      cursor: pointer;
+      margin-top: 10px;
+      margin-left:300px;
+    }

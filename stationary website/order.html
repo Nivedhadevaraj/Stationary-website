@@ -1,0 +1,83 @@
+<!DOCTYPE HTML>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width">
+    <title>order page</title>
+    <link rel="stylesheet" href="css/order.css">
+</head>
+
+<body>
+    <!--nav bar-->
+    <section class="nav">
+        <a href="index.html"><img src="images/logo.PNG"></a>
+        <h1>TINYMINISO</h1>
+        <div class="symbols">
+            <a href="signinpage.html"><img src="images/sgnimg.PNG"></a>
+            <a href=" "><img src="images/search.PNG"></a>
+            <a href="cart.html"><img src="images/cartbag.PNG"></a>
+        </div>
+    </section>
+    <!--order details-->
+    <section class="order">
+        <div class="right">
+            <div class="box">
+                <div class="one">
+                    <h2>Delivering to Reena</h2>
+                    <p><span style="color:blue">Change</span></p>
+                </div>
+                <p>Address,State,Pincode</p>
+                <p><span style="color:blue">Add delivery instructions</span></p>
+            </div>
+            <div class="box">
+                <h2>Payment Methods</h2>
+                <input type="radio"><b>Credit card or Debit card</b><br>
+                <img src="images/debit.PNG" width="150"><br><br>
+                <input type="radio" id="netBankingRadio" name="payment">
+                <b>Net Banking</b><br><br><br>
+                <div class="bank-list" id="bankList">
+                    <label><input type="radio" name="bank"> HDFC Bank</label><br>
+                    <label><input type="radio" name="bank"> AXIS Bank</label><br>
+                    <label><input type="radio" name="bank"> IOB Bank</label><br>
+                    <label><input type="radio" name="bank"> Federal Bank</label><br>
+                    <label><input type="radio" name="bank"> ICICI Bank</label><br>
+                </div>
+
+                <button class="btn" id="continueBtn">Continue</button>
+                <script>
+                    const netBankingRadio = document.getElementById("netBankingRadio");
+                    const bankList = document.getElementById("bankList");
+                    const continueBtn = document.getElementById("continueBtn");
+
+                    // Show list when radio is clicked
+                    netBankingRadio.addEventListener("click", () => {
+                        bankList.style.display = "block";
+                    });
+
+                    // Hide list when continue is clicked
+                    continueBtn.addEventListener("click", () => {
+                        bankList.style.display = "none";
+                    });
+                </script><br><br><br>
+                <input type="radio"><b>Cash on delivery</b><br>
+            </div>
+        </div>
+        <div class="left">
+            <div class="first">
+                <p>ITEMS IN TOTAL:-</p>
+                <p>Rs 360.00</p>
+            </div>
+            <div class="first">
+                <p>DELIVERY CHARGES</p>
+                <p>FREE</p>
+            </div>
+            <hr>
+            <div class="first">
+                <p>AMOUNT PAYABLE</p>
+                <p>₹ 360.00</p>
+            </div>
+            <P>inclusive all taxes</P>
+            <button><a href="thankyoupage.html">Place order</a></button>
+        </div>
+    </section>
